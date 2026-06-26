@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>amir website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="nav">
+    НАВИГАЦИЯ<br><br>
+
+    <button onclick="showPage('home')">Главная</button>
+    <button onclick="showPage('library')">Библиотека</button>
+
+    <button onclick="changeTheme()">Тема</button>
+    <button onclick="blockinvis()">Скрыть текст</button>
+    <button onclick="changeImage()">Сменить фото</button>
+</div>
+
+<div id="home" class="page active">
+
+    <div class="main-container">
+
+        <div class="profile">
+
+            <div class="avatar">
+                <img id="myImage" class="img"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOiYwIrN-VqrV7NNd_w1wMJ3UbhU-kIq-ntbJSk8APWaN2uEGOMPvbr4k&s=10" alt="Avatar">
+            </div>
+
+            <div class="name">
+                <h1>конь</h1>
+            </div>
+
+        </div>
+
+        <div id="block-invis" class="center">
+
+            <p class="text">
+               <h3>конь</h3> 
+
+Лошадь — это крупное травоядное млекопитающее, которое относится к семейству лошадиных и отряду непарнокопытных. Это одно из первых животных, которых приручил человек, изменив ход человеческой истории.
+            </p>
+
+        </div>
+
+        <div class="counter">
+            <button onclick="clickblock()">Click me</button>
+            <h2>Клик: <span id="count">0</span></h2>
+        </div>
+
+        <div class="footer">
+            <h3>Контакты</h3>
+            <p>номер телефона:8 7052434823</p>
+            <p>почта:islambekovamir</p>
+    <p>telegram:amir</p>
+    <p>instagram:_amirgsxx</p>
+        </div>
+
+    </div>
+
+</div>
+
+<div id="library" class="page">
+
+    <div class="library">
+
+        <div class="library-grid">
+
+            <div class="book">
+                <img class="book-cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSygI9Su1IhALyn_5bn4ySgG_CMZulk1EAFeBM7toKScQ&s=10">
+                <p>книги</p>
+            </div>
+
+            <div class="book">
+                <img class="book-cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBVPKAnjNBHDaCw-RqUKZIhZTIlAU48DqC58H7b_jJQA&s=10">
+                Игры
+            </div>
+
+            <div class="book">
+                <img class="book-cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2cfKw1PrKOX6K-aVSmEQ-jwE4fxoRPQGowM9tobbAQw&s">
+                Фильмы
+            </div>
+
+            <div class="book">
+                <img class="book-cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxXgEJ3iscd4XRjQD3tsWSERqoOSdYGLFiJCvnGw8oFg&s=10">
+                Сериалы
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Библиотека
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
